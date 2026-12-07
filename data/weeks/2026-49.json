@@ -1,0 +1,869 @@
+{
+  "week": "2026-49",
+  "from": "2026-11-30",
+  "to": "2026-12-06",
+  "newsletters": 7,
+  "candidates": 308,
+  "note": {
+    "ca": "Anthropic ajorna l'entrenament del seu proper model per reforçar la seguretat, i em sembla un bon senyal: qui pot frenar, frena. Però el rumor que SAP estudia 10.000 acomiadaments per reestructurar-se al voltant de la IA recorda que la pressa sovint la paguen les persones. Frenar models sí; frenar la reflexió sobre l'ocupació, no.",
+    "es": "Anthropic aplaza el entrenamiento de su próximo modelo para reforzar la seguridad, y me parece una buena señal: quien puede frenar, frena. Pero el rumor de que SAP estudia 10.000 despidos para reestructurarse en torno a la IA recuerda que las prisas a menudo las pagan las personas. Frenar modelos sí; frenar la reflexión sobre el empleo, no.",
+    "en": "Anthropic is delaying training of its next model to strengthen safety, and I think that's a good sign: those who can slow down, do. But the rumor that SAP is considering 10,000 layoffs to restructure around AI is a reminder that haste is often paid for by people. Slowing down models, yes; slowing down reflection on employment, no."
+  },
+  "items": [
+    {
+      "id": "2026-49-01",
+      "n": 5,
+      "date": "2026-12-01",
+      "company": "Anthropic",
+      "category": "models",
+      "is_release": false,
+      "rumor": false,
+      "hot": true,
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "title": {
+        "ca": "Anthropic ajorna almenys sis setmanes l'entrenament del proper model d'IA",
+        "es": "Anthropic retrasa al menos seis semanas el entrenamiento de su próximo modelo de IA",
+        "en": "Anthropic verschiebt Training des nächsten KI-Modells um mindestens sechs Wochen"
+      },
+      "line": {
+        "ca": "L'inici de l'entrenament passa del novembre al gener per millorar les mesures de seguretat; segons el CEO Amodei, no hi ha hagut cap incident.",
+        "es": "El inicio del entrenamiento pasa de noviembre a enero para mejorar las medidas de seguridad; según el CEO Amodei, no ha habido ningún incidente.",
+        "en": "Der Trainingsstart verschiebt sich vom November auf Januar, um die Sicherheitsvorkehrungen zu verbessern; einen Zwischenfall gab es laut CEO Amodei nicht."
+      },
+      "og": {
+        "ca": "Anthropic ajorna sis setmanes l'entrenament del model",
+        "es": "Anthropic retrasa seis semanas el entrenamiento",
+        "en": "Anthropic delays next model training by six weeks"
+      }
+    },
+    {
+      "id": "2026-49-02",
+      "n": 5,
+      "date": "2026-12-02",
+      "company": "Amazon",
+      "category": "models",
+      "is_release": true,
+      "rumor": false,
+      "hot": true,
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "title": {
+        "ca": "AWS presenta Amazon Ergo, un model obert d'1,1 bilions de paràmetres, i eines per a agents a Re:Invent",
+        "es": "AWS presenta Amazon Ergo, un modelo abierto de 1,1 billones de parámetros, y herramientas para agentes en Re:Invent",
+        "en": "AWS unveils Amazon Ergo open 1.1T-parameter model and agent tools at Re:Invent"
+      },
+      "line": {
+        "ca": "AWS ha llançat Amazon Ergo, un model obert d'1,1 bilions de paràmetres per al desenvolupament de programari i la feina empresarial, a més d'eines de confiança i cost per a agents.",
+        "es": "AWS ha lanzado Amazon Ergo, un modelo abierto de 1,1 billones de parámetros para el desarrollo de software y el trabajo empresarial, además de herramientas de confianza y coste para agentes.",
+        "en": "AWS launched Amazon Ergo, an open 1.1 trillion-parameter model for software development and enterprise work, plus agent trust and cost tools."
+      },
+      "og": {
+        "ca": "AWS presenta Amazon Ergo i eines agèntiques",
+        "es": "AWS presenta Amazon Ergo y herramientas agénticas",
+        "en": "AWS unveils Amazon Ergo and agentic tools"
+      }
+    },
+    {
+      "id": "2026-49-03",
+      "n": 4,
+      "date": "2026-12-01",
+      "company": "xAI",
+      "category": "products",
+      "is_release": true,
+      "rumor": false,
+      "hot": true,
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "title": {
+        "ca": "Cursor s'integra a Grok Build",
+        "es": "Cursor se integra en Grok Build",
+        "en": "Cursor geht in Grok Build auf"
+      },
+      "line": {
+        "ca": "Gairebé quatre mesos després de l'adquisició per SpaceX, la marca Cursor desapareix; la divisió d'IA unifica les seves eines de programació sota el nom Grok Build.",
+        "es": "Casi cuatro meses después de la adquisición por SpaceX, la marca Cursor desaparece; la división de IA unifica sus herramientas de programación bajo el nombre Grok Build.",
+        "en": "Knapp vier Monate nach der Übernahme durch SpaceX verschwindet die Marke Cursor; die KI-Sparte führt ihre Programmierwerkzeuge unter dem Namen Grok Build zusammen."
+      },
+      "og": {
+        "ca": "Cursor s'integra dins de Grok Build",
+        "es": "Cursor se integra en Grok Build",
+        "en": "Cursor merges into Grok Build"
+      }
+    },
+    {
+      "id": "2026-49-04",
+      "n": 4,
+      "date": "2026-12-02",
+      "company": "Google",
+      "category": "models",
+      "is_release": true,
+      "rumor": false,
+      "hot": true,
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "title": {
+        "ca": "Google DeepMind publica CellGemma per predir reaccions cel·lulars",
+        "es": "Google DeepMind publica CellGemma para predecir reacciones celulares",
+        "en": "Google DeepMind veröffentlicht CellGemma zur Vorhersage von Zellreaktionen"
+      },
+      "line": {
+        "ca": "El model, que es pot descarregar gratuïtament, prediu reaccions a fàrmacs i intervencions genètiques i funciona en una sola targeta gràfica d'estació de treball.",
+        "es": "El modelo, que se puede descargar gratuitamente, predice reacciones a fármacos e intervenciones genéticas y funciona en una sola tarjeta gráfica de estación de trabajo.",
+        "en": "Das frei herunterladbare Modell sagt Reaktionen auf Medikamente und Gen-Eingriffe vorher und läuft auf einer einzelnen Workstation-Grafikkarte."
+      }
+    },
+    {
+      "id": "2026-49-05",
+      "n": 3,
+      "date": "2026-11-30",
+      "company": "Google",
+      "category": "research",
+      "is_release": false,
+      "rumor": false,
+      "hot": true,
+      "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+      "title": {
+        "ca": "El cap de Google DeepMind diu que la IA que ajuda a construir IA és darrere del salt de Gemini",
+        "es": "El jefe de Google DeepMind dice que la IA que ayuda a construir IA está detrás del salto de Gemini",
+        "en": "Google DeepMind chief says AI helping build AI is behind Gemini's jump"
+      },
+      "line": {
+        "ca": "Koray Kavukcuoglu ha declarat al Financial Times que la IA que ajuda a construir IA ha impulsat la millora de Gemini, amb els humans encara al capdavant.",
+        "es": "Koray Kavukcuoglu ha declarado al Financial Times que la IA que ayuda a construir IA ha impulsado la mejora de Gemini, con los humanos aún al mando.",
+        "en": "Koray Kavukcuoglu told the Financial Times that AI helping build AI drove Gemini's improvement, with humans still in charge."
+      }
+    },
+    {
+      "id": "2026-49-06",
+      "n": 3,
+      "date": "2026-12-01",
+      "company": "NVIDIA",
+      "category": "society",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
+      "title": {
+        "ca": "El cap de Nvidia, Huang, ha de declarar davant el Congrés dels EUA",
+        "es": "El jefe de Nvidia, Huang, debe declarar ante el Congreso de EE. UU.",
+        "en": "Nvidia-Chef Huang muss vor US-Kongress aussagen"
+      },
+      "line": {
+        "ca": "Huang respon preguntes de tres comissions de la Cambra de Representants i del Senat, entre altres sobre un presumpte contraban de xips a la Xina.",
+        "es": "Huang responde preguntas de tres comisiones de la Cámara de Representantes y del Senado, entre otras sobre un presunto contrabando de chips a China.",
+        "en": "Huang beantwortet Fragen von drei Ausschüssen des Repräsentantenhauses und des Senats, unter anderem zu mutmaßlichem Chip-Schmuggel nach China."
+      }
+    },
+    {
+      "id": "2026-49-07",
+      "n": 3,
+      "date": "2026-12-01",
+      "company": "Anthropic",
+      "category": "research",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://cirg.org/statements/1/",
+      "title": {
+        "ca": "Un model d'Anthropic troba vulnerabilitats en criptografia postquàntica",
+        "es": "Un modelo de Anthropic encuentra vulnerabilidades en criptografía poscuántica",
+        "en": "Anthropic-Modell findet Schwachstellen in Post-Quanten-Verschlüsselung"
+      },
+      "line": {
+        "ca": "Segons l'empresa, un model d'Anthropic no publicat ha descobert debilitats en procediments de criptografia postquàntica, sense importància pràctica per als sistemes actuals.",
+        "es": "Según la empresa, un modelo de Anthropic no publicado ha descubierto debilidades en procedimientos de criptografía poscuántica, sin importancia práctica para los sistemas actuales.",
+        "en": "Ein unveröffentlichtes Anthropic-Modell entdeckte laut Unternehmen Schwächen in Verfahren für Post-Quanten-Verschlüsselung, ohne praktische Bedeutung für heutige Systeme."
+      }
+    },
+    {
+      "id": "2026-49-08",
+      "n": 3,
+      "date": "2026-12-01",
+      "company": "Other",
+      "category": "society",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://apnews.com/article/uk-burnham-ai-warning-guardrails-g20-e1aa4b628f6991283dc4cae1b7286d1a",
+      "title": {
+        "ca": "Burnham veu eines d'IA implicades en el pirateig del sistema social britànic",
+        "es": "Burnham ve herramientas de IA implicadas en el hackeo del sistema social británico",
+        "en": "Burnham sieht KI-Werkzeuge bei Hack des britischen Sozialsystems im Spiel"
+      },
+      "line": {
+        "ca": "El primer ministre es basa en una advertència de l'AI Security Institute i vol aprofitar la presidència del G20 el 2027 per a un pacte.",
+        "es": "El primer ministro se basa en una advertencia del AI Security Institute y quiere aprovechar la presidencia del G20 en 2027 para un pacto.",
+        "en": "Der Premier beruft sich auf eine Warnung des AI Security Institute und will die G20-Präsidentschaft 2027 für einen Pakt nutzen."
+      }
+    },
+    {
+      "id": "2026-49-09",
+      "n": 3,
+      "date": "2026-12-01",
+      "company": "Amazon",
+      "category": "products",
+      "is_release": true,
+      "rumor": false,
+      "hot": false,
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "title": {
+        "ca": "AWS presenta Quick Docs, Sheets i Slides amb disseny centrat en agents",
+        "es": "AWS presenta Quick Docs, Sheets y Slides con diseño centrado en agentes",
+        "en": "AWS unveils Quick Docs, Sheets and Slides with agent-first design"
+      },
+      "line": {
+        "ca": "L'agent d'IA d'Amazon incorpora aplicacions de productivitat natives adreçades a Microsoft Word, Excel i PowerPoint.",
+        "es": "El agente de IA de Amazon incorpora aplicaciones de productividad nativas dirigidas a Microsoft Word, Excel y PowerPoint.",
+        "en": "Amazon's AI agent gains native productivity apps aimed at Microsoft Word, Excel and PowerPoint."
+      }
+    },
+    {
+      "id": "2026-49-10",
+      "n": 3,
+      "date": "2026-12-01",
+      "company": "Mistral",
+      "category": "models",
+      "is_release": true,
+      "rumor": false,
+      "hot": false,
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "title": {
+        "ca": "Mistral publica un model multimodal d'embedding d'1,2B de paràmetres",
+        "es": "Mistral publica un modelo multimodal de embedding de 1,2B de parámetros",
+        "en": "Mistral releases 1.2B-parameter multimodal embedding model"
+      },
+      "line": {
+        "ca": "Mistral Multimodal Embed mapifica imatges, vídeo i text multilingüe en un espai compartit com a pesos oberts.",
+        "es": "Mistral Multimodal Embed asigna imágenes, vídeo y texto multilingüe a un espacio compartido como pesos abiertos.",
+        "en": "Mistral Multimodal Embed maps images, video and multilingual text into one shared space as open weights."
+      }
+    },
+    {
+      "id": "2026-49-11",
+      "n": 3,
+      "date": "2026-12-01",
+      "company": "Other",
+      "category": "research",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "title": {
+        "ca": "Belfort Labs presenta una previsualització del model Bel-0 que respon prompts xifrats",
+        "es": "Belfort Labs presenta una vista previa del modelo Bel-0 que responde a prompts cifrados",
+        "en": "Belfort Labs previews Bel-0 model that answers prompts while encrypted"
+      },
+      "line": {
+        "ca": "La demo pública utilitza una única clau compartida per a tothom, de manera que la previsualització encara no és privada.",
+        "es": "La demo pública utiliza una única clave compartida para todos, por lo que la vista previa aún no es privada.",
+        "en": "The public demo uses one shared key for everyone, so the preview is not yet private."
+      }
+    },
+    {
+      "id": "2026-49-12",
+      "n": 3,
+      "date": "2026-12-01",
+      "company": "OpenAI",
+      "category": "society",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "title": {
+        "ca": "Altman i Brockman demanen límits per a la superintel·ligència",
+        "es": "Altman y Brockman piden límites para la superinteligencia",
+        "en": "Altman und Brockman fordern Grenzen für Superintelligenz"
+      },
+      "line": {
+        "ca": "El cap d'OpenAI, Sam Altman, i Greg Brockman exigeixen estàndards comuns del sector que limitin quant més intel·ligent que els humans pot arribar a ser una superintel·ligència.",
+        "es": "El jefe de OpenAI, Sam Altman, y Greg Brockman exigen estándares comunes del sector que limiten cuánto más inteligente que los humanos puede llegar a ser una superinteligencia.",
+        "en": "OpenAI-Chef Sam Altman und Greg Brockman verlangen gemeinsame Branchenstandards, die begrenzen, wie viel klüger als Menschen eine Superintelligenz werden darf."
+      }
+    },
+    {
+      "id": "2026-49-13",
+      "n": 3,
+      "date": "2026-12-02",
+      "company": "NVIDIA",
+      "category": "models",
+      "is_release": true,
+      "rumor": false,
+      "hot": false,
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+      "title": {
+        "ca": "Nvidia amplia la seva línia de models oberts amb Nemotron 4 Super i Nemotron 3.5 Decision",
+        "es": "Nvidia amplía su línea de modelos abiertos con Nemotron 4 Super y Nemotron 3.5 Decision",
+        "en": "Nvidia expands open model lineup with Nemotron 4 Super and Nemotron 3.5 Decision"
+      },
+      "line": {
+        "ca": "Nvidia ha presentat a GTC DC nous models oberts per a tasques agèntiques, presa de decisions i IA física, a més d'una suite d'avaluació Model Risk Bench.",
+        "es": "Nvidia ha presentado en GTC DC nuevos modelos abiertos para tareas agénticas, toma de decisiones e IA física, además de una suite de evaluación Model Risk Bench.",
+        "en": "Nvidia debuted new open models for agentic tasks, decision-making and physical AI at GTC DC, plus a Model Risk Bench evaluation suite."
+      }
+    },
+    {
+      "id": "2026-49-14",
+      "n": 3,
+      "date": "2026-12-03",
+      "company": "Other",
+      "category": "society",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "title": {
+        "ca": "Bernie Sanders qualifica la IA d'emergència nacional i demana una pausa",
+        "es": "Bernie Sanders califica la IA de emergencia nacional y pide una pausa",
+        "en": "Bernie Sanders nennt KI einen nationalen Notstand und fordert Pause"
+      },
+      "line": {
+        "ca": "El senador vol una llei per a una pausa en la IA avançada i una prohibició de la superintel·ligència; no esmenta cap esborrany.",
+        "es": "El senador quiere una ley para una pausa en la IA avanzada y una prohibición de la superinteligencia; no menciona ningún borrador.",
+        "en": "Der Senator will ein Gesetz für eine Pause bei fortgeschrittener KI und ein Verbot von Superintelligenz, einen Entwurf nennt er nicht."
+      }
+    },
+    {
+      "id": "2026-49-15",
+      "n": 3,
+      "date": "2026-12-03",
+      "company": "OpenAI",
+      "category": "products",
+      "is_release": true,
+      "rumor": false,
+      "hot": false,
+      "url": "https://chatgpt.com/dots",
+      "title": {
+        "ca": "OpenAI porta a Europa els agents permanents Dots",
+        "es": "OpenAI lleva a Europa los agentes permanentes Dots",
+        "en": "OpenAI bringt Dauer-Agenten Dots nach Europa"
+      },
+      "line": {
+        "ca": "Els subscriptors Plus reben l'agent sense cost addicional; fins ara era exclusiu de Pro, i les proves empresarials s'allarguen fins al 13 de gener.",
+        "es": "Los suscriptores Plus reciben el agente sin coste adicional; hasta ahora era exclusivo de Pro, y las pruebas empresariales se alargan hasta el 13 de enero.",
+        "en": "Plus-Abonnenten erhalten den Agenten ohne Aufpreis, bisher war er Pro vorbehalten; Unternehmens-Tests laufen bis 13. Januar."
+      }
+    },
+    {
+      "id": "2026-49-16",
+      "n": 3,
+      "date": "2026-12-03",
+      "company": "Google",
+      "category": "models",
+      "is_release": true,
+      "rumor": false,
+      "hot": false,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "title": {
+        "ca": "Google publica el model de veu en temps real Gemini 4 Live i Live Translate",
+        "es": "Google publica el modelo de voz en tiempo real Gemini 4 Live y Live Translate",
+        "en": "Google releases Gemini 4 Live real-time voice model and Live Translate"
+      },
+      "line": {
+        "ca": "Gemini 4 Live comença a respondre en 0,39 segons, més de tres vegades més ràpid que Gemini 3.8 Live.",
+        "es": "Gemini 4 Live empieza a responder en 0,39 segundos, más de tres veces más rápido que Gemini 3.8 Live.",
+        "en": "Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than Gemini 3.8 Live."
+      }
+    },
+    {
+      "id": "2026-49-17",
+      "n": 3,
+      "date": "2026-12-04",
+      "company": "Google",
+      "category": "models",
+      "is_release": true,
+      "rumor": false,
+      "hot": false,
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "title": {
+        "ca": "Google publica MedGemma 2, IA sanitària amb versió per a mòbil sense connexió",
+        "es": "Google publica MedGemma 2, IA sanitaria con versión para móvil sin conexión",
+        "en": "Google releases MedGemma 2 health AI with offline phone version"
+      },
+      "line": {
+        "ca": "El model obert inclou una variant E4B pensada per a mòbils, tauletes i portàtils perquè les clíniques amb mala connexió la puguin executar al dispositiu.",
+        "es": "El modelo abierto incluye una variante E4B pensada para móviles, tabletas y portátiles para que las clínicas con mala conexión puedan ejecutarla en el dispositivo.",
+        "en": "The open model includes an E4B variant built for phones, tablets and laptops so clinics with poor internet can run it on-device."
+      }
+    },
+    {
+      "id": "2026-49-18",
+      "n": 2,
+      "date": "2026-11-29",
+      "company": "Other",
+      "category": "money",
+      "is_release": false,
+      "rumor": true,
+      "hot": false,
+      "url": "https://finance.yahoo.com/technology/ai/articles/sap-weighs-cutting-least-10-161548594.html",
+      "title": {
+        "ca": "SAP estudia com a mínim 10.000 acomiadaments en una reestructuració centrada en IA",
+        "es": "SAP estudia al menos 10.000 despidos en una reestructuración centrada en IA",
+        "en": "SAP weighs at least 10,000 job cuts in AI-focused restructuring"
+      },
+      "line": {
+        "ca": "Bloomberg ha informat que SAP considera com a mínim 10.000 acomiadaments com a part d'una proposta de reestructuració centrada en IA.",
+        "es": "Bloomberg ha informado de que SAP considera al menos 10.000 despidos como parte de una propuesta de reestructuración centrada en IA.",
+        "en": "Bloomberg reported SAP is considering at least 10,000 job cuts as part of a proposed AI-focused restructuring."
+      }
+    },
+    {
+      "id": "2026-49-19",
+      "n": 2,
+      "date": "2026-11-29",
+      "company": "NVIDIA",
+      "category": "models",
+      "is_release": true,
+      "rumor": false,
+      "hot": false,
+      "url": "https://huggingface.co/spaces/nvidia/nemotron-labs-image-30b-a3b",
+      "title": {
+        "ca": "NVIDIA publica el generador d'imatges Nemotron-Labs-Image 30B",
+        "es": "NVIDIA publica el generador de imágenes Nemotron-Labs-Image 30B",
+        "en": "NVIDIA releases Nemotron-Labs-Image 30B image generator"
+      },
+      "line": {
+        "ca": "El model genera imatges un token visual alhora i NVIDIA ha publicat els seus pesos, el tokenitzador visual i el codi d'inferència.",
+        "es": "El modelo genera imágenes un token visual a la vez y NVIDIA ha publicado sus pesos, el tokenizador visual y el código de inferencia.",
+        "en": "The model generates images one visual token at a time and NVIDIA released its weights, visual tokenizer and inference code."
+      }
+    },
+    {
+      "id": "2026-49-20",
+      "n": 2,
+      "date": "2026-11-29",
+      "company": "Other",
+      "category": "society",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+      "title": {
+        "ca": "Nova York prohibeix durant cinc anys la venda de joguines amb chatbots d'IA",
+        "es": "Nueva York prohíbe durante cinco años la venta de juguetes con chatbots de IA",
+        "en": "New York enacts five-year ban on selling toys with AI chatbots"
+      },
+      "line": {
+        "ca": "La governadora de Nova York, Hochul, ha signat una prohibició de cinc anys de la venda de joguines amb chatbots d'IA incorporats.",
+        "es": "La gobernadora de Nueva York, Hochul, ha firmado una prohibición de cinco años de la venta de juguetes con chatbots de IA incorporados.",
+        "en": "New York Governor Hochul signed a five-year ban on the sale of toys with built-in AI chatbots."
+      }
+    },
+    {
+      "id": "2026-49-21",
+      "n": 2,
+      "date": "2026-11-30",
+      "company": "OpenAI",
+      "category": "society",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://www.trendingtopics.eu/openai-widerklage-apple-datenklau-zulieferer/",
+      "title": {
+        "ca": "OpenAI presenta una reconvenció contra Apple",
+        "es": "OpenAI presenta una reconvención contra Apple",
+        "en": "OpenAI reicht Widerklage gegen Apple ein"
+      },
+      "line": {
+        "ca": "OpenAI acusa Apple de robatori de secrets comercials i afirma pressió sobre proveïdors; un tribunal encara no ha decidit.",
+        "es": "OpenAI acusa a Apple de robo de secretos comerciales y afirma presión sobre proveedores; un tribunal aún no ha decidido.",
+        "en": "OpenAI wirft Apple Geschäftsgeheimnisdiebstahl vor und behauptet Druck auf Zulieferer; ein Gericht hat noch nicht entschieden."
+      }
+    },
+    {
+      "id": "2026-49-22",
+      "n": 2,
+      "date": "2026-11-30",
+      "company": "Google",
+      "category": "money",
+      "is_release": false,
+      "rumor": true,
+      "hot": false,
+      "url": "https://www.drweb.de/google-spacex-mehr-rechenleistung-mieten/",
+      "title": {
+        "ca": "Musk diu que Google està interessada a llogar més capacitat de càlcul a SpaceX",
+        "es": "Musk dice que Google está interesada en alquilar más capacidad de cálculo a SpaceX",
+        "en": "Musk says Google interested in renting more computing capacity from SpaceX"
+      },
+      "line": {
+        "ca": "Elon Musk ha declarat que Google ha expressat interès a llogar més capacitat de càlcul a SpaceX, sense preu ni calendari.",
+        "es": "Elon Musk ha declarado que Google ha expresado interés en alquilar más capacidad de cálculo a SpaceX, sin precio ni calendario.",
+        "en": "Elon Musk said Google expressed interest in renting more computing capacity from SpaceX, without price or timeline."
+      }
+    },
+    {
+      "id": "2026-49-23",
+      "n": 2,
+      "date": "2026-11-30",
+      "company": "Anthropic",
+      "category": "society",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://api.parliament.uk/committees/publications/56062",
+      "title": {
+        "ca": "El president d'una comissió britànica demana a Anthropic l'informe METR sense censurar",
+        "es": "El presidente de una comisión británica pide a Anthropic el informe METR sin censurar",
+        "en": "UK committee chair asks Anthropic for unredacted METR report"
+      },
+      "line": {
+        "ca": "Liam Byrne ha sol·licitat l'informe sense censurar sobre la recerca assistida per IA a Anthropic i una explicació de les censures abans del 4 de desembre.",
+        "es": "Liam Byrne ha solicitado el informe sin censurar sobre la investigación asistida por IA en Anthropic y una explicación de las censuras antes del 4 de diciembre.",
+        "en": "Liam Byrne requested the unredacted report on AI-assisted research at Anthropic and an explanation of redactions by Dec. 4."
+      }
+    },
+    {
+      "id": "2026-49-24",
+      "n": 2,
+      "date": "2026-12-01",
+      "company": "Other",
+      "category": "products",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://the-decoder.de/black-friday-war-laut-stripe-daten-der-bisher-geschaeftigste-tag-fuer-ki-shopping-agenten/",
+      "title": {
+        "ca": "Stripe: els agents de compres amb IA generen un volum rècord el Black Friday",
+        "es": "Stripe: los agentes de compras con IA generan un volumen récord en Black Friday",
+        "en": "Stripe: KI-Shopping-Agenten sorgen für Rekordvolumen am Black Friday"
+      },
+      "line": {
+        "ca": "El volum de compres mitjançant agents de compres amb IA ha estat un 36 % superior al rècord anterior; un terç dels compradors ha utilitzat un agent per primera vegada.",
+        "es": "El volumen de compras mediante agentes de compras con IA ha sido un 36 % superior al récord anterior; un tercio de los compradores ha utilizado un agente por primera vez.",
+        "en": "Das Volumen von Käufen über KI-Shopping-Agenten lag 36 % über dem bisherigen Rekordtag, ein Drittel der Käufer nutzte erstmals einen Agenten."
+      }
+    },
+    {
+      "id": "2026-49-25",
+      "n": 2,
+      "date": "2026-12-01",
+      "company": "Apple",
+      "category": "products",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "title": {
+        "ca": "Apple signa més de 20 mitjans per alimentar la IA de Siri amb informació en temps real",
+        "es": "Apple firma más de 20 medios para alimentar la IA de Siri con información en tiempo real",
+        "en": "Apple signs over 20 news outlets to feed Siri AI real-time reporting"
+      },
+      "line": {
+        "ca": "Els acords amb AP, CNN i la BBC volen fer que les respostes de Siri sobre l'actualitat siguin més oportunes i precises.",
+        "es": "Los acuerdos con AP, CNN y la BBC pretenden que las respuestas de Siri sobre la actualidad sean más oportunas y precisas.",
+        "en": "Deals with AP, CNN and the BBC aim to make Siri's answers on current events more timely and accurate."
+      }
+    },
+    {
+      "id": "2026-49-26",
+      "n": 2,
+      "date": "2026-12-01",
+      "company": "Other",
+      "category": "money",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "title": {
+        "ca": "Nuvacore, abans de la sèrie A de més de 200 milions USD amb una valoració de 2.200 milions USD",
+        "es": "Nuvacore, antes de la serie A de más de 200 millones USD con una valoración de 2.200 millones USD",
+        "en": "Nuvacore vor Series A über 200 Mio. USD bei 2,2 Mrd. USD Bewertung"
+      },
+      "line": {
+        "ca": "La startup desenvolupa CPU per a centres de dades d'IA; Coatue lidera la ronda, Arm planeja una inversió estratègica i encara no hi ha producte llest per al mercat.",
+        "es": "La startup desarrolla CPU para centros de datos de IA; Coatue lidera la ronda, Arm planea una inversión estratégica y aún no hay producto listo para el mercado.",
+        "en": "Das Startup entwickelt CPUs für KI-Rechenzentren; Coatue führt die Runde an, Arm plant ein strategisches Investment, ein marktreifes Produkt gibt es noch nicht."
+      }
+    },
+    {
+      "id": "2026-49-27",
+      "n": 2,
+      "date": "2026-12-01",
+      "company": "NVIDIA",
+      "category": "society",
+      "is_release": false,
+      "rumor": true,
+      "hot": false,
+      "url": "https://x.com/rogoswami/status/2127432715947610396?a=c9O7BhE-9rQbTSoYpwo&s=20",
+      "title": {
+        "ca": "Nvidia considera remodelar el seu consell d'administració",
+        "es": "Nvidia considera remodelar su consejo de administración",
+        "en": "Nvidia erwägt Umbau seines Verwaltungsrats"
+      },
+      "line": {
+        "ca": "Segons Semafor, Nvidia pensa a ampliar o substituir membres del consell d'administració, arran de les crítiques per la gestió del CEO Jensen Huang.",
+        "es": "Según Semafor, Nvidia piensa en ampliar o sustituir miembros del consejo de administración, a raíz de las críticas por la gestión del CEO Jensen Huang.",
+        "en": "Laut Semafor denkt Nvidia über eine Erweiterung oder einen Austausch von Verwaltungsratsmitgliedern nach, Anlass ist Kritik am Umgang mit CEO Jensen Huang."
+      }
+    },
+    {
+      "id": "2026-49-28",
+      "n": 2,
+      "date": "2026-12-01",
+      "company": "Google",
+      "category": "products",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
+      "title": {
+        "ca": "Google vol convertir la cerca en un agent personal d'IA a partir del 2027",
+        "es": "Google quiere convertir la búsqueda en un agente personal de IA a partir de 2027",
+        "en": "Google will die Suche ab 2027 zum persönlichen KI-Agenten umbauen"
+      },
+      "line": {
+        "ca": "Segons documents interns, la plataforma hauria de combinar chatbot, agent proactiu i cerca clàssica.",
+        "es": "Según documentos internos, la plataforma debería combinar chatbot, agente proactivo y búsqueda clásica.",
+        "en": "Laut internen Dokumenten soll die Plattform Chatbot, proaktiven Agenten und klassische Suche verbinden."
+      }
+    },
+    {
+      "id": "2026-49-29",
+      "n": 2,
+      "date": "2026-12-01",
+      "company": "Google",
+      "category": "products",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "",
+      "title": {
+        "ca": "Els usuaris d'OpenRouter van gastar més en models de Google que en Anthropic per primera vegada el 2026",
+        "es": "Los usuarios de OpenRouter gastaron más en modelos de Google que en Anthropic por primera vez en 2026",
+        "en": "OpenRouter users spent more on Google models than Anthropic for first time in 2026"
+      },
+      "line": {
+        "ca": "Google també va ser el principal creador de models per despesa total a la plataforma, i Gemini Neon 4 ja està disponible a OpenRouter.",
+        "es": "Google también fue el principal creador de modelos por gasto total en la plataforma, y Gemini Neon 4 ya está disponible en OpenRouter.",
+        "en": "Google was also the top model maker by total spend on the platform, and Gemini Neon 4 is now available on OpenRouter."
+      }
+    },
+    {
+      "id": "2026-49-30",
+      "n": 2,
+      "date": "2026-12-01",
+      "company": "OpenAI",
+      "category": "research",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://thezvi.wordpress.com/2026/11/30/openai-shares-perplexity-as-measure-of-intelligence/",
+      "title": {
+        "ca": "OpenAI defensa la perplexitat com a mètrica estandarditzada per avaluar models d'IA",
+        "es": "OpenAI defiende la perplejidad como métrica estandarizada para evaluar modelos de IA",
+        "en": "OpenAI advocates perplexity as a standardized metric for evaluating AI models"
+      },
+      "line": {
+        "ca": "La iniciativa vol establir estàndards de seguretat compartits al sector, tot i que la variabilitat de tokenitzadors i entrenament planteja reptes.",
+        "es": "La iniciativa pretende establecer estándares de seguridad compartidos en el sector, aunque la variabilidad de tokenizadores y entrenamiento plantea retos.",
+        "en": "The initiative aims to establish shared safety standards across the industry, though tokenizer and training variability pose challenges."
+      }
+    },
+    {
+      "id": "2026-49-31",
+      "n": 2,
+      "date": "2026-12-02",
+      "company": "Apple",
+      "category": "society",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://www.trendingtopics.eu/apple-openai-481-geschaeftsgeheimnisse/",
+      "title": {
+        "ca": "Apple amplia la demanda contra OpenAI a 481 secrets comercials",
+        "es": "Apple amplía la demanda contra OpenAI a 481 secretos comerciales",
+        "en": "Apple weitet Klage gegen OpenAI auf 481 Geschäftsgeheimnisse aus"
+      },
+      "line": {
+        "ca": "Apple acusa OpenAI del robatori de 481 secrets comercials en lloc dels 104 anteriors; OpenAI nega les acusacions.",
+        "es": "Apple acusa a OpenAI del robo de 481 secretos comerciales en lugar de los 104 anteriores; OpenAI niega las acusaciones.",
+        "en": "Apple wirft OpenAI den Diebstahl von 481 statt bisher 104 Geschäftsgeheimnissen vor; OpenAI bestreitet die Vorwürfe."
+      }
+    },
+    {
+      "id": "2026-49-32",
+      "n": 2,
+      "date": "2026-12-02",
+      "company": "OpenAI",
+      "category": "money",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://the-decoder.de/chatgpt-hersteller-bekommt-nicht-genug-geld-zusammen-investoren-werden-vorsichtig/",
+      "title": {
+        "ca": "Segons el FT, OpenAI només recapta fins a 20.000 milions USD",
+        "es": "Según el FT, OpenAI solo recauda hasta 20.000 millones USD",
+        "en": "OpenAI sammelt laut FT nur bis zu 20 Mrd. USD ein"
+      },
+      "line": {
+        "ca": "En lloc dels 30.000 milions USD previstos amb una valoració d'almenys 1,4 bilions USD, ara són fins a 20.000 milions USD amb 1,25 bilions USD; el termini per als inversors s'ha ampliat.",
+        "es": "En lugar de los 30.000 millones USD previstos con una valoración de al menos 1,4 billones USD, ahora son hasta 20.000 millones USD con 1,25 billones USD; el plazo para los inversores se ha ampliado.",
+        "en": "Statt der geplanten 30 Mrd. USD bei mindestens 1,4 Bio. USD Bewertung sind es nun bis zu 20 Mrd. USD bei 1,25 Bio. USD, die Investorenfrist wurde verlängert."
+      }
+    },
+    {
+      "id": "2026-49-33",
+      "n": 2,
+      "date": "2026-12-02",
+      "company": "Meta",
+      "category": "products",
+      "is_release": true,
+      "rumor": false,
+      "hot": false,
+      "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+      "title": {
+        "ca": "Meta llança als EUA el gadget d'IA Muse Charm",
+        "es": "Meta lanza en EE. UU. el gadget de IA Muse Charm",
+        "en": "Meta startet KI-Gadget Muse Charm in den USA"
+      },
+      "line": {
+        "ca": "El dispositiu, de 299 USD, ofereix accés a l'agent d'IA de Meta Muse, però no està disponible a Alemanya ni a la UE.",
+        "es": "El dispositivo, de 299 USD, ofrece acceso al agente de IA de Meta Muse, pero no está disponible en Alemania ni en la UE.",
+        "en": "Das 299 USD teure Gerät bietet Zugriff auf Metas KI-Agenten Muse, ist aber in Deutschland und der EU nicht verfügbar."
+      }
+    },
+    {
+      "id": "2026-49-34",
+      "n": 2,
+      "date": "2026-12-03",
+      "company": "Meta",
+      "category": "society",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "title": {
+        "ca": "Instagram deixarà de recomanar imatges realistes d'IA sense etiquetar a públics nous",
+        "es": "Instagram dejará de recomendar imágenes realistas de IA sin etiquetar a públicos nuevos",
+        "en": "Instagram to stop recommending unlabeled realistic AI images to new audiences"
+      },
+      "line": {
+        "ca": "Les etiquetes no reduiran l'abast, però les imatges d'IA no declarades que passin per fotos reals no es recomanaran.",
+        "es": "Las etiquetas no reducirán el alcance, pero las imágenes de IA no declaradas que pasen por fotos reales no se recomendarán.",
+        "en": "Labels will not reduce reach, but undisclosed AI images that pass for real photos will not be recommended."
+      }
+    },
+    {
+      "id": "2026-49-35",
+      "n": 2,
+      "date": "2026-12-03",
+      "company": "Other",
+      "category": "money",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "title": {
+        "ca": "Ora recapta 75 milions USD per a la infraestructura web d'agents d'IA",
+        "es": "Ora recauda 75 millones USD para la infraestructura web de agentes de IA",
+        "en": "Ora sammelt 75 Mio. USD für Web-Infrastruktur von KI-Agenten"
+      },
+      "line": {
+        "ca": "Ronda seed liderada per Sequoia i Index Ventures, sèrie A de Bessemer; segons les seves dades, per Ora han passat més de 10.000 milions d'operacions d'agents.",
+        "es": "Ronda seed liderada por Sequoia e Index Ventures, serie A de Bessemer; según sus datos, por Ora han pasado más de 10.000 millones de operaciones de agentes.",
+        "en": "Seed-Runde unter Führung von Sequoia und Index Ventures, Series A von Bessemer; über Ora liefen laut eigenen Angaben mehr als 10 Mrd. Agentenvorgänge."
+      }
+    },
+    {
+      "id": "2026-49-36",
+      "n": 2,
+      "date": "2026-12-03",
+      "company": "Amazon",
+      "category": "products",
+      "is_release": true,
+      "rumor": false,
+      "hot": false,
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/12/aws-brings-claude-site-customer-facilities-marking-potential-boost-federal-clients/417460/",
+      "title": {
+        "ca": "Anthropic i AWS ofereixen Claude on-premises mitjançant AWS AI Factories",
+        "es": "Anthropic y AWS ofrecen Claude on-premises mediante AWS AI Factories",
+        "en": "Anthropic and AWS offer on-premises Claude via AWS AI Factories"
+      },
+      "line": {
+        "ca": "Les empreses poden executar Claude als seus propis centres de dades amb maquinari gestionat per AWS, cosa que respon a necessitats d'IA sobirana i compliment normatiu.",
+        "es": "Las empresas pueden ejecutar Claude en sus propios centros de datos con hardware gestionado por AWS, lo que responde a necesidades de IA soberana y cumplimiento normativo.",
+        "en": "Enterprises can run Claude in their own data centers on AWS-managed hardware, addressing sovereign AI and compliance needs."
+      }
+    },
+    {
+      "id": "2026-49-37",
+      "n": 2,
+      "date": "2026-12-03",
+      "company": "OpenAI",
+      "category": "products",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://x.com/OpenAI/status/2128275305320399293?a=w7rJHOzbi9sMLzvuYAQ&s=20",
+      "title": {
+        "ca": "OpenAI revoca el tall amb Cursor i manté els models a Grok Build sota l'acord amb SpaceX",
+        "es": "OpenAI revoca el corte con Cursor y mantiene los modelos en Grok Build bajo el acuerdo con SpaceX",
+        "en": "OpenAI reverses Cursor cutoff, keeps models in Grok Build under SpaceX deal"
+      },
+      "line": {
+        "ca": "OpenAI havia planejat tallar els seus models de l'eina abans anomenada Cursor abans d'un nou acord amb SpaceX.",
+        "es": "OpenAI había planeado cortar sus modelos de la herramienta antes llamada Cursor antes de un nuevo acuerdo con SpaceX.",
+        "en": "OpenAI had planned to cut off its models from the tool formerly called Cursor before a new SpaceX agreement."
+      }
+    },
+    {
+      "id": "2026-49-38",
+      "n": 2,
+      "date": "2026-12-03",
+      "company": "Other",
+      "category": "money",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "title": {
+        "ca": "Discovery Loop, de Jeff Dean, recapta 1.200 milions USD en una ronda seed",
+        "es": "Discovery Loop, de Jeff Dean, recauda 1.200 millones USD en una ronda seed",
+        "en": "Jeff Dean's Discovery Loop raises $1.2B seed round"
+      },
+      "line": {
+        "ca": "La startup planeja utilitzar IA per fer experiments de recerca i desenvolupa eines internes per automatitzar la millora de sistemes.",
+        "es": "La startup planea utilizar IA para realizar experimentos de investigación y desarrolla herramientas internas para automatizar la mejora de sistemas.",
+        "en": "The startup plans to use AI to conduct research experiments, building in-house tools to automate system improvement."
+      }
+    },
+    {
+      "id": "2026-49-39",
+      "n": 2,
+      "date": "2026-12-03",
+      "company": "Anthropic",
+      "category": "society",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "title": {
+        "ca": "Amazon, Anthropic, Apple, Google, Microsoft i OpenAI donen suport a la crida per la criptografia postquàntica",
+        "es": "Amazon, Anthropic, Apple, Google, Microsoft y OpenAI apoyan el llamamiento por la criptografía poscuántica",
+        "en": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI back post-quantum cryptography call"
+      },
+      "line": {
+        "ca": "Empreses rivals d'IA i tecnologia han emès una declaració conjunta que insta els governs a accelerar la migració a la criptografia postquàntica.",
+        "es": "Empresas rivales de IA y tecnología han emitido una declaración conjunta que insta a los gobiernos a acelerar la migración a la criptografía poscuántica.",
+        "en": "Rival AI and tech firms issued a joint statement urging governments to accelerate migration to post-quantum cryptography."
+      }
+    },
+    {
+      "id": "2026-49-40",
+      "n": 2,
+      "date": "2026-12-04",
+      "company": "Other",
+      "category": "society",
+      "is_release": false,
+      "rumor": false,
+      "hot": false,
+      "url": "https://www.gamestar.de/artikel/nsa-post-quanten-kryptografie,3464433.html",
+      "title": {
+        "ca": "La NSA i la CISA insten la criptografia postquàntica mentre els avenços en IA amenacen el xifratge",
+        "es": "La NSA y la CISA instan a la criptografía poscuántica mientras los avances en IA amenazan el cifrado",
+        "en": "NSA and CISA urge post-quantum cryptography as AI advances threaten encryption"
+      },
+      "line": {
+        "ca": "Les agències dels EUA han demanat una migració coordinada a la criptografia postquàntica a mesura que els models de frontera es tornen més capaços en matemàtiques complexes.",
+        "es": "Las agencias de EE. UU. han pedido una migración coordinada a la criptografía poscuántica a medida que los modelos de frontera se vuelven más capaces en matemáticas complejas.",
+        "en": "The US agencies called for coordinated migration to post-quantum cryptography as frontier models grow more capable at complex math."
+      }
+    }
+  ]
+}
